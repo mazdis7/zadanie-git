@@ -14,6 +14,11 @@ int main()
 {
 	int liczba;
 	cin >> liczba;
+	if(liczba<=0)
+	{
+		cout << "Liczba musi byc dodatnia" << endl;
+		return 0;
+	}
 	cout << liczba << ": " << (czy_bezkwadratowa(liczba) ? "bezkwadratowa" : "nie jest bezkwadratowa") << endl;
 	return 0;
 }
